@@ -1,0 +1,21 @@
+# Local inputs, credentials and artifacts
+/private/
+/.local/
+/local-inputs/
+/artifacts/
+/scratch/
+**/检查与指南*.md
+**/屏幕截图*.png
+**/截图*.png
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.tmp
+*.bak
+*.swp
+__pycache__/
+.pytest_cache/
+.DS_Store
+Thumbs.db
