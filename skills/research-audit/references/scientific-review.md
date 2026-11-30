@@ -4,11 +4,11 @@ Use the shared status vocabulary on scoped units. PASS means the stated criterio
 
 ## SR-01 Knowledge gain
 
-Name what a result would change in understanding, prediction, or decision. Negative and replication results can add knowledge when they resolve a real uncertainty. Repetition with no decision-relevant contrast merits little additional investment.
+Name what a result would change in understanding, prediction, or decision. Negative results, replications, and newly established boundary conditions can add knowledge when they resolve a real uncertainty. Algorithmic novelty is optional when the contribution is an empirical or theoretical insight. Repetition with no decision-relevant contrast merits little additional investment.
 
 ## SR-02 Question and mechanism
 
-Turn the question into an observable relationship with a named scope. Give candidate mechanisms and observable consequences where relevant. Allow a primarily descriptive study when its descriptive question matters.
+Turn the phenomenon or apparent mismatch into a question about an observable relationship with a named scope. State the question separately from the candidate mechanisms or methods. Give candidate mechanisms and observable consequences where relevant. Allow a primarily descriptive study when its descriptive question matters.
 
 ## SR-03 Testable hypotheses
 
@@ -16,7 +16,7 @@ State what would support, weaken, or leave the hypothesis unresolved. Distinguis
 
 ## SR-04 Discriminating experiments
 
-Map the plausible rival explanations to different predicted outcomes. Use a counterexample, controlled contrast, matched comparison, or factorial design suited to the inference. Include a relevant simple baseline when it could account for the result.
+Map the plausible rival explanations to different predicted outcomes. Prioritize a feasible test whose possible outcomes would change which explanations remain viable. Use a counterexample, controlled contrast, matched comparison, or factorial design suited to the inference. Include a relevant simple baseline when it could account for the result.
 
 ## SR-05 Bold exploration
 

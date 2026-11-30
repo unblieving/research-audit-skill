@@ -16,7 +16,7 @@ Research Audit is an instruction-only Agent Skill for machine learning, AI, and 
 | Post-Experiment Audit | Recalculation, statistics, interpretation, counterexamples, and generalization |
 | Project Audit | Research direction, historical results, literature overlap, marginal value, and next decisions |
 
-Specify a mode or let the Skill infer it from the request.
+Specify a mode or let the Skill infer it from the request. For decisions spanning stages, the research logic workflow connects a motivating observation to a scoped question, discriminating tests, and an evidence-based decision to continue, revise, validate, or stop. [Research logic workflow](skills/research-audit/references/modes.md#research-logic-workflow)
 
 ## Example matrix
 

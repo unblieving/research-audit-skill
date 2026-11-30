@@ -16,7 +16,7 @@ Research Audit 是面向机器学习、人工智能及其他实证科研领域�
 | Post-Experiment Audit | 独立核算、统计、解释、反例与泛化 |
 | Project Audit | 科研主线、历史结果、文献重合、边际价值与后续决策 |
 
-可以显式指定模式，也可以由 Skill 根据请求判断。
+可以显式指定模式，也可以由 Skill 根据请求判断。对于跨阶段决策，科研逻辑审查流程从待解释的现象出发，明确科学问题与边界，选择判别性实验，再依据证据决定继续、调整、独立验证或停止。[科研逻辑审查流程](skills/research-audit/references/modes.md#research-logic-workflow)
 
 ## 矩阵示例
 

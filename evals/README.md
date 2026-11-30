@@ -2,6 +2,8 @@
 
 [Prompts](prompts.md) are synthetic. The [rubric](rubric.md) defines case-level expectations and a separate report-format check. [Results](results.md) records the observed comparison and links to the actual responses.
 
+The [research logic follow-up](runs/research-logic.md) records the F-03 comparison on a working revision after v0.1.0-alpha.
+
 ## Reproduce the comparison
 
 1. Freeze the prompt and rubric. Use a fresh agent context for each case and arm when possible. Give both arms the same prompt, evidence, tool scope, and model settings. Hide the rubric and prior responses from candidates.
